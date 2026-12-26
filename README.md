@@ -3,6 +3,12 @@
 An open-world jungle action-adventure with a Hindi story, for Android and Windows.
 A game by **Brajendra (BKC)** · [You B Tech](https://youtube.com/@You_B_Tech)
 
+![Lobby](screenshots/lobby.png)
+
+| Mission 1: Homecoming | Chandanpur village |
+| --- | --- |
+| ![Mission 1](screenshots/mission1.png) | ![Chandanpur village](screenshots/mission1-village.png) |
+
 ## Download
 
 | Platform | File |
